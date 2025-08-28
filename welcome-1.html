@@ -1,0 +1,312 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finzapp</title>
+  <!--styles-->
+  <link rel="stylesheet" type="text/css" href="site-assets/css/core.css" />
+  <link rel="stylesheet" type="text/css" href="site-assets/css/grid.css" />
+  <link rel="stylesheet" type="text/css" href="site-assets/css/owl.css" />
+  <link rel="stylesheet" type="text/css" href="site-assets/css/materialize.css">
+
+  <link rel="stylesheet" type="text/css" href="site-assets/css/welcome.css">
+
+  <link rel="stylesheet" href="site-assets/css/animate.min.css">
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/css/swiper.min.css" />
+  <!--Google Fonts-->
+  <link
+    href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700|Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i|Raleway:100,100i,200,300,400,500,600,700,800,900"
+    rel="stylesheet">
+</head>
+<style>
+  .select-hidden {
+    display: none;
+    visibility: hidden;
+    padding-right: 10px;
+  }
+  
+  .select {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    font-size: 16px;
+    color: #fff;
+    width: 100%;
+    height: 30px;
+    
+  }
+  
+  .select-styled {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    /* background-color: #c0392b; */
+    padding: 8px 6px;
+    -moz-transition: all 0.2s ease-in;
+    -o-transition: all 0.2s ease-in;
+    -webkit-transition: all 0.2s ease-in;
+    transition: all 0.2s ease-in;
+    border-bottom: 1px solid #dbdbdb !important;
+    color: #999;
+    font-size: 14px;
+  line-height: 12px;
+  }
+  .select-styled:after {
+    content: "";
+    width: 0;
+    height: 0;
+    border: 7px solid transparent;
+    border-color: #999 transparent transparent transparent;
+    position: absolute;
+    top: 16px;
+    right: 10px;
+  }
+  .select-styled:hover {
+    background-color: transparent;
+  }
+  .select-styled:active, .select-styled.active {
+    background-color: transparent;
+  }
+  .select-styled:active:after, .select-styled.active:after {
+    top: 9px;
+    border-color: transparent transparent #ddd transparent;
+  }
+  
+  .select-options {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    z-index: 999;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    background-color: #fff;
+  }
+  .select-options li {
+    margin: 0;
+    padding: 12px 0;
+    text-indent: 15px;
+    border-top: 1px solid #f7f7f7;
+    -moz-transition: all 0.15s ease-in;
+    -o-transition: all 0.15s ease-in;
+    -webkit-transition: all 0.15s ease-in;
+    transition: all 0.15s ease-in;
+    color: #000;
+    font-size: 14px;
+    background: #f7f7f7;
+    margin-bottom: 1px;
+    text-align: left;
+  }
+  .select-options li:hover {
+    color: #000;
+    background: #fbfbfb;
+  }
+  .select-options li[rel="hide"] {
+    display: none;
+  }
+</style>
+<body>
+
+
+  <div class="logo_section">
+    <img src="http://www.finzapp.com/site-assets/images/logo/Finzapp-Logo.png" class="animatable fadeInUp" style="animation-delay: .5s;">
+    <h4 class="animatable fadeInUp" style="animation-delay: .5s;">Site under upgradation work.</h4>
+    <p class="animatable fadeInUp" style="animation-delay: .5s;">
+       For any loan requirement,<br> please submit your details and we will contact you.
+    </p>
+    <!-- <p class="animatable fadeInUp d-none" style="animation-delay: .5s;">
+      Site under upgradation work. For any loan requirement, please submit your details and we will contact you.
+    </p> -->
+  </div>
+  <div class="form_section">
+    <div class="form_group animatable fadeInUp" style="animation-delay: .5s;">
+      <div class="floating-label">      
+        <input class="floating-input" type="text" placeholder=" ">
+        <label>Name</label>
+      </div>
+      <!-- <span class="error">Enter your name</span> -->
+    </div>
+    <div class="form_group animatable fadeInUp" style="animation-delay: .5s;">
+      <div class="floating-label">      
+        <input class="floating-input" type="text" placeholder=" ">
+        <label>Mobile Number</label>
+      </div>
+      <!-- <span class="error">Enter your mobile number</span> -->
+    </div>
+    <div class="form_group animatable fadeInUp" style="animation-delay: .5s;">
+      <div class="floating-label">      
+        <select class="floating-select" onclick="this.setAttribute('value', this.value);" value="">
+          <option></option>
+          <option value="Chennai">Chennai</option>
+          <option value="Bangalore">Bangalore</option>
+          <option value="Coimbatore">Coimbatore</option>
+          <option value="Madurai">Madurai</option>
+          <option value="Mumbai">Mumbai</option>
+        </select>
+        <label>Location</label>
+      </div>
+      <!-- <span class="error">Select your location</span> -->
+    </div>
+    <div class="form_group animatable fadeInUp" style="animation-delay: .5s;">
+      <div class="floating-label">      
+        <input class="floating-input" type="text" placeholder=" ">
+        <label>Loan Amount Required</label>
+      </div>
+      <!-- <span class="error">Enter your loan amount required</span> -->
+    </div>
+    <div class="form_group">
+      <div class="floating-label">      
+        <select class="custom-select" name="product">
+          <option value="Select">Product</option>
+          <option value="Gold Loan">Gold Loan</option>
+          <option value="Personal Loan">Personal Loan</option>
+          <option value="Home Loan">Home Loan</option>
+          <option value="Loan Against Property">Loan Against Property</option>
+          <option value="Overdraft">Overdraft</option>
+          <option value="Cash Credit">Cash Credit</option>
+        </select>
+        <!-- <label>Product</label> -->
+      </div>
+      <!-- <span class="error">Select your product</span> -->
+    </div>
+    <div class="floating-label"> 
+      <select name="ddlService" id="ddlService" class="custom-select">
+        <option value="Select">Service Interested</option>
+        <option value="Property Management">Property Management</option>
+        <option value="Tenant Management">Tenant Management</option>
+        <option value="Buy a House">Buy a House</option>
+        <option value="Sell a House">Sell a House</option>
+        <option value="Interiors">Interiors</option>
+        <option value="Home Loan">Home Loan</option>
+        <option value="Others">Others</option>
+      
+      </select>
+    
+    </div>
+
+    <div class="button_class animatable fadeInUp" style="animation-delay: .5s;">
+      <input type="button" class="button button--hyperion successPopup" value="Submit">
+    </div>
+
+  </div>
+
+  <div id="thankyou" class="overlay-popup-bg">
+    <div class="popup">
+        <a class="close" id="closethankyou">×</a>
+        <div class="content font-weight-bold my-30">
+            <h3>Thankyou for submitting form!</h3>
+        </div>
+    </div>
+</div>
+
+  <script src="site-assets/js/jquery.min.js"></script>
+  <!-- <script src="site-assets/js/owl.js"></script>
+  <script src="site-assets/js/script.js"></script> -->
+  <script src="site-assets/js/font-awesome.js"></script>
+  <!-- <script src="site-assets/js/easing.min.js"></script>
+  <script src="site-assets/js/SmoothScroll.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js"></script> -->
+  <!--slider-->
+  <!-- <script type="text/javascript" src="site-assets/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+  <script type="text/javascript" src="site-assets/rs-plugin/js/jquery.themepunch.revolution.min.js"></script> -->
+ 
+    <script>
+      $(document).ready(function () {
+            $(".successPopup").click(function () {
+                $("#thankyou").css("display", "block");
+            });
+            $("#closethankyou").click(function () {
+                $("#thankyou").css("display", "none");
+            });
+});
+    </script>
+
+<script>
+  jQuery(function($) {
+
+// Function which adds the 'animated' class to any '.animatable' in view
+var doAnimations = function() {
+  
+  // Calc current offset and get all animatables
+  var offset = $(window).scrollTop() + $(window).height(),
+      $animatables = $('.animatable');
+  
+  // Unbind scroll handler if we have no animatables
+  if ($animatables.length == 0) {
+    $(window).off('scroll', doAnimations);
+  }
+  
+  // Check all animatables and animate them if necessary
+  $animatables.each(function(i) {
+     var $animatable = $(this);
+    if (($animatable.offset().top + $animatable.height() - 20) < offset) {
+      $animatable.removeClass('animatable').addClass('animated');
+    }
+  });
+
+};
+
+// Hook doAnimations on scroll, and trigger a scroll
+$(window).on('scroll', doAnimations);
+$(window).trigger('scroll');
+
+});
+</script>
+   <script>
+            $('select').each(function(){
+    var $this = $(this), numberOfOptions = $(this).children('option').length;
+  
+    $this.addClass('select-hidden'); 
+    $this.wrap('<div class="select"></div>');
+    $this.after('<div class="select-styled"></div>');
+
+    var $styledSelect = $this.next('div.select-styled');
+    $styledSelect.text($this.children('option').eq(0).text());
+  
+    var $list = $('<ul />', {
+        'class': 'select-options'
+    }).insertAfter($styledSelect);
+  
+    for (var i = 0; i < numberOfOptions; i++) {
+        $('<li />', {
+            text: $this.children('option').eq(i).text(),
+            rel: $this.children('option').eq(i).val()
+        }).appendTo($list);
+    }
+  
+    var $listItems = $list.children('li');
+  
+    $styledSelect.click(function(e) {
+        e.stopPropagation();
+        $('div.select-styled.active').not(this).each(function(){
+            $(this).removeClass('active').next('ul.select-options').hide();
+        });
+        $(this).toggleClass('active').next('ul.select-options').toggle();
+    });
+  
+    $listItems.click(function(e) {
+        e.stopPropagation();
+        $styledSelect.text($(this).text()).removeClass('active');
+        $this.val($(this).attr('rel'));
+        $list.hide();
+        //console.log($this.val());
+    });
+  
+    $(document).click(function() {
+        $styledSelect.removeClass('active');
+        $list.hide();
+    });
+
+});
+
+     </script>
+</body>
+
+</html>

@@ -1,0 +1,536 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finzapp | Refer a loan or Apply for a loan</title>
+  <link rel="stylesheet" type="text/css" href="site-assets/css/core.css" />
+  <link rel="stylesheet" type="text/css" href="site-assets/css/grid.css" />
+  <link rel="stylesheet" type="text/css" href="site-assets/css/owl.css" />
+  <link rel="stylesheet" type="text/css" href="site-assets/css/materialize.css">
+  <!--slider-->
+  <link rel="stylesheet" type="text/css" href="site-assets/rs-plugin/css/extralayers.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="site-assets/rs-plugin/css/settings.css" media="screen" />
+  <!--Google Fonts-->
+  <link
+    href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700|Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i|Raleway:100,100i,200,300,400,500,600,700,800,900"
+    rel="stylesheet">
+  <style type="text/css">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      outline: inherit;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url(body-bg.jpg) no-repeat;
+      background-size: cover;
+    }
+
+    .logo.clslogo {
+      padding: 0;
+    }
+
+    .ResWidth {
+      width: 50%;
+    }
+    .padding0{
+      padding:0 !important;
+    }
+    .paddingRight{
+      padding-right:40px;
+    }
+
+    .d-flex {
+      display: flex;
+    }
+
+    .mobscrn.clsmobscrn img {
+      max-width: 300px;
+      vertical-align: middle;
+      width: 100%;
+    }
+
+    .flexrefer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      width: 100%;
+    }
+
+    .width45 {
+      width: 45%;
+    }
+
+    .width55 {
+      width: 55%;
+    }
+
+    .googlePlay {
+      height: 60px;
+      width: auto !important;
+      margin-top: 20px !important;
+    }
+
+    .logo.clslogo img {
+      max-width: 250px;
+    }
+
+    .clspagecontainer h2 {
+      font-size: 24px;
+      padding-bottom: 10px;
+    }
+
+    .clspagecontainer .aboutVellore h4 {
+      font-size: 24px;
+      font-weight: normal;
+      padding: 20px 0 30px;
+    }
+
+    .aboutVellore {
+      padding: 0 0 20px;
+    }
+
+    .clspagecontainer .touriumDetails {
+      padding-bottom: 25px;
+    }
+
+    /* .mobscrn.clsmobscrn img {
+	width: 100%;
+	vertical-align: middle;
+} */
+    .playstre.clsplaystre img {
+      width: 100%;
+    }
+
+    span,
+    a,
+    h1,
+    h2,
+    h3 {
+      display: inline-block;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 24px;
+      color: #000;
+    }
+
+    .landing {
+      width: 100%;
+      text-align: center;
+    }
+
+    /* .landing div {
+		padding: 44px 0;
+	} */
+    .landing div:last-child {
+      padding-bottom: 0px;
+    }
+
+    /* .logo h1 {
+	width: 20%;
+} */
+    /* .mobscrn h2 {
+	width: 18%;
+} */
+    .playstre h3 {
+      width: 10%;
+    }
+
+    .f-30 {
+      font-size: 26px !important;
+      margin-bottom: 10px;
+    }
+
+    .blackColor {
+      color: #000;
+      margin: 0;
+    }
+    .fontBold{
+      font-weight:bold;
+    }
+
+    .mobscrn.clsmobscrn img {
+      margin-top: 90px;
+    }
+
+    .clsgoogle-playblk p {
+      padding-bottom: 20px;
+    }
+
+    .playstre.clsplaystre h3 {
+      width: 10%;
+      margin-bottom: 10px;
+    }
+
+    .mobscrn.clsmobscrn {
+      padding-bottom: 30px;
+    }
+
+    .howitworksblk p {
+      padding-bottom: 15px;
+      display: flex;
+    }
+
+    .velloreLeft li,
+    .velloreRight li {
+      padding-bottom: 20px;
+    }
+
+    .clsarrow-icon {
+      padding-right: 15px;
+    }
+
+    .clsarrow-icon i {
+      color: #ffbf00;
+    }
+
+    @media(min-width: 768px) and (max-width: 991px) {
+      .mobscrn.clsmobscrn {
+        padding: 44px 0;
+      }
+
+      .mobscrn.clsmobscrn img {
+        margin-top: 30px;
+      }
+
+      .playstre.clsplaystre h3 {
+        width: 15%;
+      }
+
+      .logo.clslogo img {
+        max-width: 200px;
+      }
+
+    }
+
+    @media(min-width: 320px) and (max-width: 767px) {
+      .col-6.velloreLeft {
+        width: 100%;
+      }
+
+      .col-6.velloreRight {
+        width: 100%;
+      }
+
+      .logo.clslogo img {
+        max-width: 215px;
+      }
+
+      .mobscrn.clsmobscrn img {
+        max-width: 250px;
+      }
+
+      .width45,
+      .width55 {
+        width: 100%;
+      }
+
+      .googlePlay {
+        height: 55px;
+      }
+      .ResWidth {
+      width: 100%;
+    }
+    .flex-wrap{
+      flex-wrap: wrap;
+    }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="clearDiv">
+    <div class="container">
+      <div class="headerContent">
+        <div class="col-3 padding-left0">
+          <div class="logo header-logo before after"> <a href="index.html"> <img class="logoImg"
+                src="site-assets/images/logo/Finzapp-Logo.png"> </a> </div>
+        </div>
+        <div class="col-9">
+          <div class="navContent">
+            <!--<nav>
+            <ul class="navMenu li hvr-push">
+              <li> <a href="javascript:void(0);">Home</a> </li>
+              <li> <a href="javascript:void(0);">FAQ's</a> </li>
+              <li> <a href="javascript:void(0);">Contact</a> </li>
+              <li> <a href="javascript:void(0);">Login</a> </li>
+            </ul>
+          </nav>-->
+            <div class="clearfix"></div>
+            <!--<div class="mainMenu"><ul class="menu li hvr-underline-from-center"><li><a href="javascript:void(0);">About</a></li><li><a href="javascript:void(0);">Loans</a><span class="downArrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span></li><li><a href="javascript:void(0);">Credit Cards</a></li><li><a href="javascript:void(0);">Insurance</a><span class="downArrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span></li><li><a href="javascript:void(0);">Refer & Earn </a></li><li><a href="javascript:void(0);">How it Works</a></li><li><a href="javascript:void(0);">More</a><span class="downArrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span></li></ul></div>-->
+            <div class="nav-wrap">
+
+              <!-- //mobile menu button -->
+              <div id="mainnav" class="mainnav">
+                <div class="res_menu">&#9776;</div>
+                <ul class="menu  hvr-underline-from-center">
+                  <li><a href="index.html"><i class="fa fa-home" class="homeIcon"></i></a></li>
+                  <li><a href="about.html">ABOUT </a></li>
+                  <li class="has-menu-mega" style="position: relative;">
+                    <a href="#" title=""> Loans </a> <span class="menuArrow"></span>
+                    <div class="menu-mega overflow">
+                      <div class="subLeft divAlgin">
+                        <ul class="subList">
+                          <li class="" data-tab="#submenu1">
+                            <a href="http://www.finzapp.com/DirectLeadForm.aspx">Personal loan </a> </li>
+                          <li data-tab="#submenu2" class=""> <a
+                              href="http://www.finzapp.com/DirectLeadForm.aspx">Business loan </a> </li>
+                          <li data-tab="#submenu2" class=""><a href="http://www.finzapp.com/DirectLeadForm.aspx">Home
+                              loan </a> </li>
+                          <li data-tab="#submenu2" class=""><a href="http://www.finzapp.com/DirectLeadForm.aspx">Loan
+                              Against Property </a> </li>
+                          <li data-tab="#submenu2" class=""> <a href="http://www.finzapp.com/DirectLeadForm.aspx">Car
+                              loan </a> </li>
+                          <li data-tab="#submenu2" class="active"><a
+                              href="http://www.finzapp.com/DirectLeadForm.aspx">Used Car loan </a> </li>
+                          <li data-tab="#submenu2"><a href="http://www.finzapp.com/DirectLeadForm.aspx">Car
+                              Refinance</a> </li>
+                        </ul>
+                      </div>
+                      <div class="subCenter divAlgin">
+                        <div class="menuTab" id="submenu1">
+
+                        </div>
+
+                      </div>
+                    </div>
+                    <!-- /.submenu menu-mega -->
+                  </li>
+                  <!-- <li><a href="refer-earn.html">Refer &amp; Earn</a></li> -->
+                  <!-- <li><a href="javascript:void(0);">FAQ</a></li> -->
+                  <li><a href="contact.aspx">Contact Us</a></li>
+
+                  <!-- <li><a href="javascript:void(0);">Tools</a></li> -->
+
+                </ul>
+                <!-- /.menu -->
+              </div>
+              <!-- /.mainnav -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="landing">
+    <!-- <div class="logo clslogo">
+    <h1 class="wow fadeInDown" data-wow-duration="1s" data-wow-delay="0.5s"><img src="site-assets/images/logo.png" alt="logo" /></h1>
+  </div> -->
+    <div class="flexrefer">
+      <div class="mobscrn clsmobscrn width45">
+        <h2 class="wow zoomIn" data-wow-duration="1s" data-wow-delay="1s"><img src="site-assets/images/mob-screen.jpg"
+            alt="mob-screen" /></h2>
+      </div>
+      <div class="width55">
+        <div class="landtxt clsgoogle-playblk">
+          <!-- <p class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="1.5s">Please download our mobile app FINZAPP from google play store to refer a loan or apply for a loan.</p> -->
+          <!--<p class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="1.8s">This website is being upgraded for new business plan and will be live soon.</p>
+ -->
+          <div class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="1.5s">
+            <div>
+              <h3 class="f-30">Easy to Refer</h3>
+            </div>
+            <div>
+              <h3 class="f-30">Easy to Earn</h3>
+            </div>
+            <div>
+              <h3 class="f-30">Anybody can Earn</h3>
+            </div>
+            <div>
+              <h3 class="f-30">So can You !</h3>
+            </div>
+            <div>
+              <h3 class="f-30 blackColor">Download Now</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="playstre clsplaystre">
+          <a href="https://play.google.com/store/apps/details?id=com.panobiz.finzapp&hl=en" target="blank"><img
+              src="site-assets/images/play-store.png" alt="play" class="googlePlay" /></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <section class="divClear clspagecontainer">
+    <div class="container">
+
+      <div class="howitworksblk d-flex flex-wrap">
+        <div class="ResWidth">
+          <div class="pageTitle  aboutVellore padding0">
+            <h4 class="wow fadeInDown " data-wow-duration="1.3s" data-wow-delay="0.3s">Why Finzapp</h4>
+          </div>
+          <div class="mar-top30"></div>
+          <p class="wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.6s">
+            <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span>
+            <span class="paddingRight">Finzapp, is partnered with many major Banks & NBFCs to reach their loan products to the end borrower across India. We give a platform to anyone who wants to avail the best deal on loans and with fast approvals. It is simple to avail a loan through Finzapp as our experts take care of your loan needs. </span></p>
+        </div>
+        <div class="ResWidth">
+          <div class="aboutVellore clearfix">
+            <div class="finz-app-blk">
+              <h4>How it works</h4>
+              <div class=" velloreLeft tour">
+                <ul class="list wow fadeIn" data-wow-duration="1.3s" data-wow-delay="0.9s">
+
+                  <li> <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span><span class="fontBold">Step 1. </span>
+                    Download Finzapp from Google play store on your Android. </li>
+                  <li> <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span><span class="fontBold">Step 2.
+   </span>                  Register yourself as our Referral Partner.
+                  </li>
+                </ul>
+              </div>
+              <div class=" velloreRight tour">
+                <ul class="list wow fadeIn" data-wow-duration="1.3s" data-wow-delay="1.8s">
+                  <li> <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span><span class="fontBold">Step 3. </span>
+                    Refer anyone who wants a loan ( please refer only genuine deserving cases )</li>
+                  <li> <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span><span class="fontBold">Step 4. </span>
+                    Our team follows up and if facilitates loan based on eligibility , from our principal lenders.
+
+                  </li>
+                  <li> <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span><span class="fontBold">Step 5. </span>
+                    Once the loan is disbursed through us you will be informed.
+
+                  </li>
+                  <li> <span class="clsarrow-icon"><i class="fa fa-arrow-right" aria-hidden="true"></i></span><span class="fontBold">Step 6. </span> In 45 days of the loan being disbursed your referral payout is paid to your account.
+
+                  </li>
+                  <li> <span class="clsarrow-icon">(Please note that all payouts is on Loan disbursed leads only subject to the loan being processed through our company) 
+
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="clearDiv">
+      <div class="container">
+        <div class="col-6 mb15 clsfooter-retail">
+          <div class="footerLink">
+            <h6><span class="fooderIcon"><img src="site-assets/images/icon/services/Retail.png"></span> Retail /
+              Individual</h6>
+            <ul class="linkListFooter li clearDiv hvr-wobble-horizontal">
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Personal Loan</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Home Loan</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Car Loan</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Used Car Loan</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Loan Against Property</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Car Refinance</a></li>
+            </ul>
+            <!--<ul class="linkListFooter li clearDiv hvr-wobble-horizontal">
+            <li><a href="javascript:void(0);">Two Wheeler Loans</a></li>
+            <li><a href="javascript:void(0);">Educational Loans</a></li>
+            <li><a href="javascript:void(0);">Home Equity Loans</a></li>
+            <li><a href="javascript:void(0);">Loan Against Property </a></li>
+          </ul>-->
+          </div>
+        </div>
+        <div class="col-6 mb15 clsfooter-bussiness">
+          <div class="footerLink">
+            <h6><span class="fooderIcon"><img src="site-assets/images/icon/services/SME.png"></span>Sme / Business </h6>
+            <ul class="linkListFooter li clearDiv hvr-wobble-horizontal">
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Business Loans</a></li>
+
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Car Loans</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Used Car Loans</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Loan Against Property</a></li>
+              <li><a href="http://www.finzapp.com/DirectLeadForm.aspx">Car Refinance</a></li>
+            </ul>
+            <!--<ul class="linkListFooter li clearDiv hvr-wobble-horizontal">
+            <li><a href="javascript:void(0);">Two Wheeler Loans</a></li>
+            <li><a href="javascript:void(0);">Educational Loans</a></li>
+            <li><a href="javascript:void(0);">Home Equity Loans</a></li>
+            <li><a href="javascript:void(0);">Loan Against Property </a></li>
+          </ul>-->
+          </div>
+        </div>
+        <!--<div class="col-6 ">
+        <div class="footerLink">
+          <h6><span class="fooderIcon"><img src="site-assets/images/icon/services/credit.png"></span>Credit Cards</h6>
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="footerLink">
+          <h6><span class="fooderIcon"><img src="site-assets/images/icon/services/insurance.png"></span>Insurance</h6>
+        </div>
+      </div>-->
+        <div class="col-12">
+          <div class="clearfix"></div>
+          <div class="footerLine clearDiv"></div>
+          <div class="clearfix"></div>
+          <div class="footerBottom">
+            <div class="col-6 padding-left0">
+              <ul class="footerInfo li">
+                <li><span class="footerCall"><i class="fa fa-phone-square" aria-hidden="true"></i></span><a
+                    href="javascript:void(0);">+91 90430 33604</a></li>
+                <li><span class="footerMail"><i class="fa fa-envelope" aria-hidden="true"></i></span><a
+                    href="javascript:void(0);">info@finzapp.com</a></li>
+                <li><span class="footerMail"><i class="fa fa-users" aria-hidden="true"></i></span><a
+                    href="policy.html">Referer Partner Policy</a></li>
+              </ul>
+            </div>
+            <div class="col-6 padding-right0 clsgooglepay">
+              <!--  <div class="col-3 padding-right0">
+              <h5 class="footerText text-right">Available on</h5>
+            </div>-->
+              <div class="col-12  padding-right0">
+                <!-- <div class="playStore divAlgin"> <a
+                    href="https://play.google.com/store/apps/details?id=com.panobiz.finzapp&hl=en;"
+                    class="hvr-bounce-to-right"><img src="site-assets/images/icon/google-app.png" class="appleIcon"></a>
+                </div> -->
+                <!--<div class="apple divAlgin"> <a href="javascript:void(0);" class="hvr-bounce-to-right"><img src="site-assets/images/icon/apple-app.png" class="appleIcon"></a> </div>
+              -->
+                <div class="fRight mt10"> <a href="javascript:void(0);"> <i> <img
+                        src="site-assets/images/icon/ssl-icn.png" alt="ssl-icn" align="top"> </i> <span class="ssl">SSL
+                      Protect</span> </a> </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="footerbottom clearDiv">
+      <div class="container">
+        <div class="col-7 footer-webblockfirst padding-left0">
+          <div class="copyRights">
+            <p><span>&copy; </span>2022 Panobiz Business Technologies Pvt Ltd.</p>
+          </div>
+        </div>
+        <div class="col-5 footer-webblocksecond padding-right0">
+          <div class="developer text-right"> <a href="http://parampriti.com/" class="developerLink">ParamPriti</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="site-assets/js/jquery.min.js"></script>
+    <script src="site-assets/js/owl.js"></script>
+    <script src="site-assets/js/script.js"></script>
+    <script src="site-assets/js/font-awesome.js"></script>
+    <script src="site-assets/js/easing.min.js"></script>
+    <script src="site-assets/js/SmoothScroll.js"></script>
+    <!--slider-->
+    <script type="text/javascript" src="site-assets/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+    <script type="text/javascript" src="site-assets/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+    <script type="text/javascript">
+      new WOW().init();
+    </script>
+    <script type="text/javascript">
+      $(document).ready(function () {
+        $('.res_menu').click(function () {
+          $('.menu').slideToggle(500);
+        });
+      });
+    </script>
+</body>
+
+</html>

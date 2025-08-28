@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+    <script src="https://www.hdfc.com//etc.clientlibs/housingdevelopmentfinancecorp/clientlibs/clientlib-jquery.min.js"></script>
+    <script src="https://www.hdfc.com//etc.clientlibs/housingdevelopmentfinancecorp/clientlibs/clientlib-highcharts.min.js"></script>
+    <link rel="stylesheet" href="css/emi-pluginstyle.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/emicalculator.css">
+    
+</head>
+<body>
+    <script>
+        window.adobeDataLayer = window.adobeDataLayer || [];
+        adobeDataLayer.push({
+            page: JSON.parse("{\x22hl\u002Dmaster\u002Dstructure\u002D070de07be6\x22:{\x22@type\x22:\x22housingdevelopmentfinancecorp\/components\/structure\/hl\u002Dmaster\u002Dstructure\x22,\x22repo:modifyDate\x22:\x222024\u002D09\u002D05T10:00:37Z\x22,\x22dc:title\x22:\x22Home Loan EMI Calculator | EMI Calculator | Calculate EMI for Housing Loan\x22,\x22dc:description\x22:\x22Home Loan Calculator\u002D Our easy to understand Home Loan EMI Calculator helps you calculate the EMI required to pay for your dream home. To use HDFC Bank Ltd. EMI calculator, Visit Now\x22,\x22xdm:template\x22:\x22\/conf\/housingdevelopmentfinancecorp\/settings\/wcm\/templates\/calculator\u002Dtemplate\x22,\x22xdm:language\x22:\x22en\x22,\x22xdm:tags\x22:[],\x22repo:path\x22:\x22\/content\/housingdevelopmentfinancecorp\/in\/en\/home\u002Dloan\u002Demi\u002Dcalculator.html\x22}}"),
+            event:'cmp:show',
+            eventInfo: {
+                path: 'page.hl\u002Dmaster\u002Dstructure\u002D070de07be6'
+            }
+        });
+      </script> <input type="hidden" id="page-name" value="Home Loan EMI Calculator"> <input type="hidden" id="page-category" value="Calculators"> <input type="hidden" id="page-subcategory" value="Home Loan EMI Calculator">
+
+  <header class="header-section">
+   
+  </header>
+  <div class="banner-section">
+    <img src="images/emicalcultor-banner.jpg" class="w-100 img-fluid">
+    <div class="banner-heading">
+        <div class="container">
+       <h2>EMI Calculator</h2>
+    </div>
+    </div>
+  </div>
+  <div class="container mt-4">
+    <div class="row">
+        <div class="col-xl-8 col-lg-8 left-side-part">
+            <p class="loan-type-title"><img src="images/calclender.svg"><span>Loan Type</span></p>
+            <div >
+               <ul class="loan-type-section-list">
+                <li class="active">
+                    Home Loan
+                </li>
+                <div class="line"></div>
+                <li class="second-li">
+                    Bank Over Draft/<br>Cash Credit
+                </li>
+                <div class="line"></div>
+                <li class="third-li">
+                    Term Loans
+                </li>
+                <div class="line"></div>
+                <li class="fourth-li">
+                    Loan Against <br> Properties
+                </li>
+                <div class="animation-triangle"></div>
+               </ul>
+            </div>
+        </div>
+        <div class="col-xl-12 col-lg-12 ">
+            <div>
+    
+                <div class="home-loan pt-2 pb-5">
+                    <div class="calculator-div calc-with-chart ">
+                        <div class="calculator-range-inputs-div mt-4">
+                         <div class="calculator-inp-wrap"><span> <label for="loan-amt-range" class="calculator-inp-label">Loan Amount</label>
+                           <div class="num-inp-wrap"><span class="input-prefix" style="color: #ffa600;">₹</span> <input type="text" class="calculator-num-inp" id="loan-amt-inp" value="2500000" maxlength="12">
+                           </div> </span> <input type="range" class="range-input" id="loan-amt-range" min="100000" max="100000000" step="1" value="2500000">
+                          <div class="min-max-wrap"><span class="min-inp-amt">(-)</span> <span class="max-inp-amt">(+)</span>
+                          </div>
+                         </div>
+                        
+                         <div class="calculator-inp-wrap"><span> <label for="rate-range" class="calculator-inp-label">Interest Rates</label>
+                           <div class="num-inp-wrap"><input type="text" class="calculator-num-inp" id="rate-inp" value="8.75" maxlength="6"> <span class="input-suffix" style="color: #ffa600;">%</span>
+                           </div> </span> <input type="range" class="range-input" id="rate-range" min="0.5" max="15" step="0.01" value="8.75">
+                          <div class="min-max-wrap"><span class="min-inp-amt">(-)</span> <span class="max-inp-amt">(+)</span>
+                          </div>
+                         </div>
+                         <div class="calculator-inp-wrap">
+                        <span> 
+                            <div class="d-flex">
+                            <label for="tenure-range" class="calculator-inp-label pe-4" style="width: auto;">Loan Tenure</label>
+                            <div class="">
+                                <ul class="Period-type">
+                                    <li >Monthly</li>
+                                    <li class="active">Yearly</li>
+                                </ul>
+                            </div>
+                        </div>
+                            <div class="num-inp-wrap" >
+                                <input type="text" class="calculator-num-inp" id="tenure-inp" value="30" maxlength="2">
+                            </div> 
+                        </span>
+                         <input type="range" class="range-input" id="tenure-range" min="1" max="30" step="1" value="30">
+                           <div class="min-max-wrap"><span class="min-inp-amt">(-)</span> <span class="max-inp-amt">(+)</span>
+                           </div>
+                          </div>
+                        </div>
+                        <div class="result-div">
+                         <div class="emi calculator-result-div">
+                            <div class="calcultor-left-div ">
+                                <div class="chart-label pb-4">
+                                      <div class="chart-label-list chart-label-1">
+                                           <span class="label-box"></span>
+                                           <span  class="chart-label-text">Total Interest</span>
+
+                                      </div>
+                                      <div class="chart-label-list chart-label-2">
+                                        <span class="label-box"></span>
+                                        <span class="chart-label-text">Principal Loan Amount</span>
+                                      </div>
+                                </div>
+                            <div class="calculator-chart-div" id="emi-chart-calculator">
+                                <div class="overlay-round"></div>
+                            </div>
+                            </div>
+                          <div class="result-wrapper-div  ">
+                           <div class="result-wrap"><label class="result-label">Monthly Loan EMI </label>
+                             <span>
+                             <span class="result-output main-output" id="monthly-emi"><span class="ps-1">₹</span>198341
+                             </span> 
+                             
+                             </span>
+                           </div>
+                        
+                            <div class="result-wrap d-none"><label class="result-label">Principal Amount 
+                              <div class="pie-arrow pa"></div> </label> <span>
+                              <span class="result-output" id="principal-amt"><span class="ps-1">₹</span>198341
+                              </span> </span>
+                            </div>
+                            <div class="result-wrap"><label class="result-label">Interest Amount 
+                              <div class="pie-arrow ia"></div> </label> <span>
+                              <span class="result-output" id="interest-amt"><span class="ps-1">₹</span>198341
+                              </span> </span>
+                            </div>
+                            <div class="result-wrap">
+                                <label class="result-label">Total Payment</label> 
+                                <small class="sub-text">(Principal + Interest)</small>
+                                <span>
+                              <span class="result-output" id="total-amt"><span class="ps-1">₹</span>198341
+                              </span> </span>
+                            </div>
+                           
+                           
+                          </div>
+                          
+                         </div>
+                         
+                        </div>
+                       </div> 
+            </div>
+        </div>
+       
+    </div>
+
+  </div>
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/emical.js"></script>
+</body>
+</html>

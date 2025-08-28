@@ -1,0 +1,266 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.body-div{
+    background-image: url('../images/contact/banner.jpg');
+    background-size: cover;
+    background-repeat: repeat;
+    width: 100%;
+    height: 100%;
+}
+.body-content {
+    padding: 60px 0px 75px 9%;
+    margin-left: 65px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.left-box {
+    width: 55%;
+    background-image: radial-gradient(circle at 100% 100%, transparent 1px, #febe10 1px, #febe10 3px, transparent 3px), linear-gradient(to right, #febe10, #fea010), radial-gradient(circle at 0% 100%, transparent 1px, #fea010 1px, #fea010 3px, transparent 3px), linear-gradient(to bottom, #fea010, #19a74a), radial-gradient(circle at 0% 0%, transparent 1px, #19a74a 1px, #19a74a 3px, transparent 3px), linear-gradient(to left, #19a74a, #19a74a), radial-gradient(circle at 100% 0%, transparent 1px, #19a74a 1px, #19a74a 3px, transparent 3px), linear-gradient(to top, #19a74a, #febe10);
+    background-size: 3px 3px, calc(100% - 6px) 2px, 3px 3px, 2px calc(100% - 6px);
+    background-position: top left,top center,top right,center right, bottom right,bottom center,bottom left,center left;
+    background-repeat: no-repeat;
+    padding: 50px 15px 15px 35px;
+}
+.location, .email, .call {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-bottom: 45px;
+    color: #F6F3F3;
+    text-decoration: none;
+    width: 81%;
+}
+.email a,.call a,.email a:hover,.call a:hover{
+    color: #F6F3F3;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: kanitlight;
+    font-weight: 300;
+    text-transform: lowercase;
+    line-height: 20px;
+    letter-spacing: 0.80px;
+    word-wrap: break-word
+}
+.get-touch .head{
+    margin: 0px;
+    color: #F8F8F8;
+    font-size: 30px;
+    font-family: Kanit;
+    font-weight: 400;
+    letter-spacing: 0.60px;  
+}
+.get-touch .p-p{
+    color: #F6F3F3;
+    font-size: 14px;
+    font-family: kanitlight;
+    font-weight: 300;
+    line-height: 20px;
+    letter-spacing: 0.90px;
+    width: 75%;
+}
+.get-touch {
+    margin-bottom: 60px;
+}
+.lct-img{
+    display: flex;
+    align-items: center;
+}
+.location p {
+    margin: 0px;
+    color: #F6F3F3;
+    font-size: 15px;
+    font-weight: 100;
+    text-transform: lowercase;
+    line-height: 26px;
+    letter-spacing: 0.48px;
+    /* word-wrap: break-word; */
+    font-family: kanit;
+}
+.panobiz-logo-img{
+    width: 200px;
+    height: 135px;
+}
+.panobiz-img {
+    padding-bottom: 40px;
+}
+.left-box{
+    position: relative;
+}
+.about-link {
+    /* margin-left: 30px; */
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    top: 97%;
+    gap: 25px;
+}
+.media-img{
+    width: 30px;
+    height: 30px;
+}
+.form{
+    background-color: #FFFFFF;
+    /* height: 510px; */
+    width: 390px;
+    position: absolute;
+    left: 57%;
+    border-radius: 16px;
+}
+.form input{
+    width: 85%;
+    height: 50px;
+    outline: none;
+    border: none;
+    border-bottom: 1.5px solid #C3C2C2;
+}
+textarea {
+    padding: 6px;
+    margin-top: 15px;
+    min-height: 95px;
+    width: 85%;
+    border-bottom: 1px solid #C3C2C2;
+    border-radius: 13px;
+    resize: none;
+}
+.input-div{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+span{
+    display: none;
+    transform: translateX(-95%);
+    color: red;
+}
+.captcha input{
+    width: 20%;
+    height: 50px;
+}
+.captcha p {
+    margin: 0px;
+    color: #524F4F;
+    font-size: 15px;
+    font-family: Kanit;
+    font-weight: 300;
+    letter-spacing: 0.30px;
+    word-wrap: break-word;
+}
+.captcha {
+    margin: 0px;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+}
+.form-head {
+    margin-top: 20px;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1B1C1E;
+    font-size: 22px;
+    font-family: kanit;
+    /* line-height: 40px; */
+    font-weight: 600;
+    letter-spacing: 0.60px;
+    word-wrap: break-word;
+}
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+}
+input[type=number] {
+  -moz-appearance: textfield;
+}
+input::placeholder,textarea::placeholder{
+    color: #524F4F;
+    font-size: 16px;
+    font-family: Kanitlight;
+    font-weight: 300;
+    letter-spacing: 0.40px;
+    word-wrap: break-word
+}
+.submit-div {
+    left: 38%;
+    display: flex;
+    justify-content: center;
+    margin-top: -13px;
+    position: absolute;
+}
+.submit-div button{
+    color: #F6F5F5;
+    background-color: rgb(0, 0, 0);
+    font-size: 19.12px;
+    font-family: Kanit;
+    font-weight: 500;
+    letter-spacing: 0.38px;
+    word-wrap: break-word;
+    border: none;
+    padding: 2px 15px;
+    border-radius:20px;
+}
+.footer-bottom p, .footer-bottom a {
+    font-size: 13px;
+    font-weight: 400px;
+    font-family: kanitlight;
+    color: #E3DEDE !important;
+    margin: 0px;
+}
+.footer-bottom > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 64%;
+}
+
+@media (max-width:990px){
+    .body-content {
+        padding: 60px 0px 0px 0px !important;
+        /* margin-left: 65px; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 56px;
+        justify-content: center;
+        align-content: center;
+        margin: 0px;
+        padding: 0px;
+    }
+    .form{
+        background-color: #FFFFFF;
+        /* height: 510px; */
+        width: 390px;
+        position:relative;
+        left: 0%;
+        border-radius: 16px;
+        margin-bottom: 40px;
+    }
+    .get-touch .p-p {
+        width: 90%;
+    }
+    .location, .email, .call {
+        width: 95%;
+    }
+}
+@media (max-width:768px){
+    .left-box{
+        width: 90%;
+    }
+}
+@media (max-width:500px){
+    .form{
+        width: 90%;
+    }
+}
+

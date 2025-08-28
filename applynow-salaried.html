@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+<head runat="server">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Finzapp</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- SOCIAL MEDIA META -->
+    <meta property="og:description" content="Finzapp">
+    <meta property="og:image" content="">
+    <meta property="og:site_name" content="Finzapp">
+    <meta property="og:title" content="Finzapp">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+
+    <!-- TWITTER META -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@Finzapp">
+    <meta name="twitter:creator" content="@Finzapp">
+    <meta name="twitter:title" content="Finzapp">
+    <meta name="twitter:description" content="Finzapp">
+    <meta name="twitter:image" content="">
+
+    <!-- FAVICON FILES -->
+    <link href="images-new/fav-icon.png" rel="shortcut icon">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css-new/font-awesome.min.css">
+    <link rel="stylesheet" href="css-new/bootstrap.min.css">
+    <link rel="stylesheet" href="css-new/aos.css">
+    <link rel="stylesheet" href="css-new/style.css">
+    <link rel="stylesheet" href="css-new/animate.min.css">
+
+    <link rel="stylesheet" href="css-new/apply-now.css">
+
+    <link rel="stylesheet" href="css-new//mobile-menu.css">
+
+</head>
+
+<body>
+
+    <!--==== FORM SECTION 
+    ==============================-->
+    <div class="row mx-0 col-lg-12 px-0 mb-5">
+        <div class="col-lg-6 form_left px-0" data-aos="fade-right" data-aos-duration="2000" data-aos-once="true">
+            <img src="images-new/apply/form-left.png">
+            <div class="menu-section">
+                <div class="menu-logo animatable fadeInLeft" style="animation-delay: .5s">
+                    <a href="index-new.html"><img src="images-new/logo.png"></a>
+                </div>
+                <!-- <ul class="breadcrumbs">
+                    <li><a href="index-new.html"><i class="fa fa-home"></i> Home</a></li> <li>Apply Now</li>
+                </ul> -->
+            </div>
+            <div class="banner-cont animatable fadeIn" style="animation-delay: .5s">
+                <h4>Financial Support For Your <span>Business Growth</span></h4>
+            </div>
+            <div class="menu-bar-icon" onclick="openNav()">
+                <img src="images-new/menu.png" class=" animatable fadeIn" style="animation-delay: .5s">
+            </div>
+            <div id="mySidenav" class="sidenav">
+                <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                <ul class="navbar-nav mx-auto headerMenu cl-effect-21">
+                    <li class="nav-item  px-2">
+                        <a class="nav-link px-3 py-1 " href="index-new.html">Home</a>
+                    </li>
+                    <li class="nav-item  px-2">
+                        <a class="nav-link px-3 py-1  " href="index-new.html#loans">Loans</a>
+                    </li>
+                    <li class="nav-item  px-2">
+                        <a class="nav-link px-3 py-1 " href="partner-with-us.html">Partner With Us</a>
+                    </li>
+                    <li class="nav-item  px-2">
+                        <a class="nav-link px-3 py-1 " href="jobs.html">Jobs</a>
+                    </li>
+                    <li class="nav-item  px-2">
+                        <a class="nav-link px-3 py-1 " href="contact-new.html">Contact</a>
+                    </li>
+                 
+                </ul>
+            </div>
+        </div>
+        <div class="col-lg-6 form_right px-0 basic_det" data-aos="fade-left" data-aos-duration="2000" data-aos-once="true">
+            <div class="title-sec">
+                <div class="circle-check animatable fadeInUp" style="animation-delay: .5s">
+                    <img src="images-new/apply/tick.png">
+                </div>
+                <div class="form_right-title animatable fadeInUp" style="animation-delay: .5s">
+                    <h4>Thank you for your details!</h4>
+                    <p>Few basic details please...</p>
+                </div>
+            </div>
+            <div class="floating-form animatable fadeInUp" style="animation-delay: .5s">
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input1" type="text" placeholder=" ">
+                        <label class="label1">Name of Company Employed</label>
+                    </div>
+                    <!-- <span class="error">Enter name of company employed</span> -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <select class="floating-select input2" onclick="this.setAttribute('value', this.value);" value="">
+                            <option> </option>
+                            <option Value="Partnership">Partnership</option>
+                            <option Value="Pvt Ltd.">Pvt. Ltd.</option>
+                            <option Value="Public Ltd">Public Ltd.</option> 
+                            <option Value="Others">Others</option>
+                        </select>
+                        <label class="label2">Type of company</label>
+                    </div>
+                    <!-- <span class="error">Select type of company</span> -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input3" type="text" placeholder=" ">
+                        <label class="label3">Gross Salary per month <span>(&#8377;)</span></label>
+                    </div>   
+                    <!-- <span class="error">Enter gross salary per month</span>  -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input4" type="text" placeholder=" ">
+                        <label class="label4">Net Salary per month <span>(&#8377;)</span></label>
+                    </div>   
+                    <!-- <span class="error">Enter net salary per month</span>  -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input5" type="text" placeholder=" ">
+                        <label class="label5">No of years in the company</label>
+                    </div>  
+                    <!-- <span class="error">Enter no. of years in the company</span>   -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input6" type="text" placeholder=" ">
+                        <label class="label6">Total work experience</label>
+                    </div>  
+                    <!-- <span class="error">Enter total work experience</span>   -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input6" readonly id="product" placeholder="Product_group_name_from_home_page" type="text">
+                       <label class="label7">Product</label>
+                    </div>    
+                    
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <input class="floating-input input8" type="text" placeholder=" ">
+                        <label class="label8">Loan Amount Required <span>(&#8377;)</span></label>
+                    </div>    
+                    <!-- <span class="error">Enter loan amount required</span> -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30">
+                    <div class="floating-label">      
+                        <select class="floating-select input9" onclick="this.setAttribute('value', this.value);" value="">
+                            <option> </option>
+                            <option Value="Own House">Own House</option>
+                            <option Value="Rented">Rented</option>
+                        </select>
+                        <label class="label9">Residence</label>
+                    </div>    
+                    <!-- <span class="error">Select residence</span> -->
+                </div>
+                <div class="col-lg-12 px-0 mb-30 mt-5">
+                    <input type="button" class="submit-btn mr-2" value="Submit" onclick="window.location.href='thankyou-new.html'">
+                    <input type="button" class="submit-btn skip-btn" onclick="window.location.href='thankyou-new.html'" value="Skip">
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--==== END: FORM SECTION 
+    ==============================-->
+    
+
+    <!--==== FOOTER SECTION 
+    ==============================-->
+    <footer>
+        <div class="col-lg-12 row mx-0">
+            <div class="col-lg-4 col-sm-6 text-sm-left text-center">
+                <span>©</span>
+                <script type="text/javascript">
+                    var today = new Date()
+                    var year = today.getFullYear()
+                    document.write(year)
+                </script> | Panobiz Business Technologies Pvt. Ltd.
+            </div>
+            <div class="col-lg-4 col-sm-3 text-center py-sm-0 py-1">
+                <a href="#" class="text-decoration-none" data-toggle="modal" data-target="#disclaimerModal">Disclaimer | Privacy</a> 
+            </div>
+            <div class="col-lg-4 col-sm-3 text-sm-right text-center">
+                <a href="http://duffldigital.com/" target="_blank" style="letter-spacing: 1.5px;">Duffl Digital</a>
+            </div>
+        </div>
+    </footer>
+    <!--==== END: FOOTER SECTION 
+    ==============================-->
+
+    <!-- Modal -->
+    <div class="modal fade" id="disclaimerModal" tabindex="-1" aria-labelledby="disclaimerModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title w-100 text-center" id="disclaimerModalLabel">Disclaimer</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"
+                        style="position: absolute;right: 15px; outline: none;">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <span class="aboutUsHead-line ml-0"
+                    style="margin: auto !important;height: 1px;width: 50px;"></span>
+                <div class="modal-body text-center mb-3">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has
+                    been the industry's standard dummy text ever since the 1500s, when an unknown printer took a
+                    galley of type and scrambled it to make a type specimen book.
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- JS FILES -->
+
+    <script src="js-new/jquery.min.js"></script>
+    <script src="js-new/popper.min.js"></script>
+    <script src="js-new/bootstrap.min.js"></script>
+    <script src="js-new/aos.js"></script>
+    <script src="js-new/jquery.js"></script>
+    <script src="https://code.jquery.com/jquery-1.11.3.js"></script>
+    <script>  AOS.init();</script>
+    
+    
+    <script>
+        //sidemenu bar
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "260px";
+            $(".form_right").css("z-index", "-1");
+        }
+
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+            $(".form_right").css("z-index", "1");
+        }
+        $(document).ready(function () {
+            $("#mySidenav a").click(function () {
+                $("#mySidenav").css("width", "0");
+            });
+            $(".menu-bar-icon img").hover(function () {
+                $("#mySidenav").css("width", "260px");
+            });
+        });
+
+        $(".turnOver-fst").click(function(){
+            $(".blinking-cursor").css("display", "none");
+        });
+    </script>
+    <script>
+           $('.floating-label .input1').focus(function () {
+                $('.label1').addClass('active');
+            }).blur(function () {
+                $('.label1').removeClass('active');
+            });
+
+            $('.floating-label .input2').focus(function () {
+                $('.label2').addClass('active');
+            }).blur(function () {
+                $('.label2').removeClass('active');
+            });
+
+            $('.floating-label .input3').focus(function () {
+                $('.label3').addClass('active');
+            }).blur(function () {
+                $('.label3').removeClass('active');
+            });
+
+            $('.floating-label .input4').focus(function () {
+                $('.label4').addClass('active');
+            }).blur(function () {
+                $('.label4').removeClass('active');
+            });
+
+            $('.floating-label .input5').focus(function () {
+                $('.label5').addClass('active');
+            }).blur(function () {
+                $('.label5').removeClass('active');
+            });
+
+            $('.floating-label .input6').focus(function () {
+                $('.label6').addClass('active');
+            }).blur(function () {
+                $('.label6').removeClass('active');
+            });
+
+            $('.floating-label .input7').focus(function () {
+                $('.label7').addClass('active');
+            }).blur(function () {
+                $('.label7').removeClass('active');
+            });
+
+            $('.floating-label .input8').focus(function () {
+                $('.label8').addClass('active');
+            }).blur(function () {
+                $('.label8').removeClass('active');
+            });
+
+            $('.floating-label .input9').focus(function () {
+                $('.label9').addClass('active');
+            }).blur(function () {
+                $('.label9').removeClass('active');
+            });
+
+
+</script>
+<script>
+    $(document).ready(function () {
+        $(".btnNext1").click(function(){
+            $(".turn_over").css("display", "block");
+            $(".basic_det").css("display", "none");
+        });
+    });
+</script>
+<script>
+    // Add the following code if you want the name of the file appear on select
+    $(".custom-file-input").on("change", function() {
+      var fileName = $(this).val().split("\\").pop();
+      $(this).siblings(".custom-file-label").addClass("selected").html(fileName);
+    });
+    // $(".custom-file-label1.selected").click(function(){
+    //     $("#customFile1").val(null);
+    // });
+    </script>
+   <script>
+    jQuery(function ($) {
+        // Function which adds the 'animated' class to any '.animatable' in view
+        var doAnimations = function () {
+            // Calc current offset and get all animatables
+            var offset = $(window).scrollTop() + $(window).height(),
+                $animatables = $('.animatable');
+            // Unbind scroll handler if we have no animatables
+            if ($animatables.length == 0) {
+                $(window).off('scroll', doAnimations);
+            }
+            // Check all animatables and animate them if necessary
+            $animatables.each(function (i) {
+                var $animatable = $(this);
+                if (($animatable.offset().top + $animatable.height() - 20) < offset) {
+                    $animatable.removeClass('animatable').addClass('animated');
+                }
+            });
+        };
+        // Hook doAnimations on scroll, and trigger a scroll
+        $(window).on('scroll', doAnimations);
+        $(window).trigger('scroll');
+    });
+
+    $(document).ready(function(){
+            if (window.location.hash == "#loans") {
+            $('html, body').animate({
+                scrollTop: $("#loans").offset().top
+            }, 1000);
+            }
+        });
+</script>
+
+</body>
+
+</html>

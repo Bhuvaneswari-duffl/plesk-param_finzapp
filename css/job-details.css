@@ -1,0 +1,307 @@
+.banner{
+    position: relative;
+}
+.banner p {
+    position: absolute;
+    top: 44%;
+    left: 8%;
+    color: #ffffff;
+    font-size: 26px;
+    font-family: Kanit;
+    font-weight: 700;
+    letter-spacing: 0.52px;
+    word-wrap: break-word;
+}
+p {
+    margin: 0px ;
+    color: #6E7176;
+    font-size: 16px;
+    font-family: Kanitlight;
+    font-weight: 400;
+    line-height: 23px;
+}
+.body-content {
+    /* width: 90%; */
+    box-sizing: border-box;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.content {
+    margin: 45px 0px 60px;
+    width: 85%;
+    padding: 47px;
+    /* box-shadow: 0px 0px 7px -4px black; */
+    border-radius: 12px;
+    box-shadow: 0px 0px 24px 0px rgba(0, 0, 0, 0.15);
+}
+.ui{
+    color: #0E5CB6;
+    font-size: 26px;
+    font-family: Kanit;
+    font-weight: 500;
+    text-transform: capitalize;
+    line-height: 26px;
+    letter-spacing: 0.52px;
+    word-wrap: break-word
+}
+/* .employee{
+    margin-top: 20px;
+} */
+.job {
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+.employdec-h,.job-h{
+    color: #0E5CB6;
+    font-size: 22.39px;
+    font-family: Kanit;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 29.11px;
+    letter-spacing: 0.45px;
+    word-wrap: break-word
+}
+.employee-dec p, .job-dec p{
+    color: #6E7176;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 21px; 
+    letter-spacing: 0.32px;
+}
+.skill {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.skill p {
+    padding-left: 12px;
+}
+.read-div {
+    display: flex;
+    justify-content: flex-end;
+    padding-bottom: 25px;
+}
+.read-div a,.read-div a:hover{
+    color: #0d6efd;
+    text-decoration: none;
+    cursor: pointer;
+}
+.content .read-div {
+    /* border-bottom: 1px solid #9E8585; */
+    border-bottom: 1px solid #9e858559;
+}
+.persnol-info {
+    padding: 10px 0px 0px;
+    /* border-right: 1px solid #9E8585; */
+    border-right: 1px solid #9e858559;
+}
+.persnol-info > div{
+    padding-bottom: 17px;
+}
+.info-group{
+    display: flex;
+}
+/* .Requirement-other p {
+    width: 85%;
+} */
+.Requirement-skil {
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 24px;
+    flex-wrap: wrap;
+}
+.info-group h4 {
+    color: #0E5CB6;
+    font-size: 21px;
+    font-family: Kanit;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 23.11px;
+    letter-spacing: 0.45px;
+    /* word-wrap: break-word; */
+    margin: 0px;
+    white-space: nowrap;
+}
+.more{
+    display: none;
+}
+.show{
+    display: block;
+}
+.Requirement {
+    display: flex;
+    flex-direction: column;
+    /* gap: 148px; */
+    justify-content: space-between;
+}
+.button-btn {
+    display: flex;
+    justify-content: space-around;
+    /* justify-content: center; */
+}
+.button-btn button:first-child,.button-btn button:last-child {
+    color: #65676B;
+    font-size: 20.11px;
+    cursor: pointer;
+    font-family: Kanit;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 27.52px;
+    letter-spacing: 0.40px;
+    word-wrap: break-word;
+    padding: 2px 12px;
+    border-radius: 13px;
+    border: 1px solid #B0ADAD;
+}
+
+.button-btn button:first-child{
+    background: transparent;
+    border-radius: 50px;
+}
+.button-btn button:last-child {
+    color: #1B1C1E;
+    word-wrap: break-word;
+    background: #FFE81B;
+    border-radius: 20px;
+    cursor: pointer;
+    padding: 0px 15px;
+    outline: none;
+    border: none;
+    box-shadow: 0px 0px 14.821px 0px rgba(0, 0, 0, 0.15);
+
+}
+.Requirement-skil h4,.Requirement-other h4 {
+    color: #0E5CB6;
+    font-size: 22.39px;
+    font-family: Kanit;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 23px;
+    letter-spacing: 0.45px;
+    word-wrap: break-word;
+}
+
+.qualified-info span.label-name{
+    color: #0E5CB6;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 21px; 
+    letter-spacing: 0.34px;
+}
+span.colon{
+    color: #6E7176;
+}
+.qualified-info{
+    display: table;
+}
+.qualified-info p{
+    float: right;
+}
+.qualified-info-group{
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 5px;
+}
+.qualification-group h4{
+    padding-right: 12px;
+}
+.post-date img{
+    max-width: 25px;
+}
+.post-date p{
+    font-size: 17px;
+}
+.post-date{
+    text-align: right;
+}
+.persnol-info{
+    width: 50%;
+}
+.Requirement {
+    width: 50%;
+    padding: 23px 24px 15px 25px;
+}
+
+@media screen and (max-width:500px){
+    .button-btn {
+        margin-top: 35px;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        gap: 21px;
+    }
+    .button-btn button:first-child, .button-btn button:last-child {
+        padding: 9px 13px;
+    }
+    .info-group{
+       flex-wrap: wrap;
+    }
+}
+@media (max-width:767px) {
+    .skill {
+        margin-top: 40px;
+        display: flex;
+        flex-direction: column;
+    }
+    .persnol-info {
+        padding: 10px 0px 0px;
+        border-right:none;
+    }
+    .button-btn {
+        margin-top: 35px;
+        display: flex;
+        justify-content: space-around;
+    }
+    .content {
+        width: 95%;
+        padding: 23px;
+    }
+    p {
+        font-size: 15.5px;
+    }
+    .info-group h4, .employdec-h, .job-h,.Requirement-skil h4, .Requirement-other h4 {
+        font-size: 19px;
+    }
+    .ui,.banner p {
+        font-size: 22px;
+    }
+}
+@media (max-width:1024px) {
+    .persnol-info{
+       width: 100%;
+    }
+    .content {
+        width: 90%;
+    }
+    .Requirement {
+        width: 100%;
+        padding: 0;
+       
+    }
+    .persnol-info{
+        border-right: 0px;
+
+    }
+    
+}
+
+@media (min-width:768px) and (max-width:1080px){
+    .button-btn {
+        margin-top: 35px;
+        
+        gap: 21px;
+    }
+    .button-btn button:first-child, .button-btn button:last-child {
+        padding: 6px 13px;
+    }
+}
+
+
+/* footer */
+.footer, footer a, footer a:hover {
+    background: #1B1C1E;
+    color: #ffffff;
+    font-size: 14px;
+}

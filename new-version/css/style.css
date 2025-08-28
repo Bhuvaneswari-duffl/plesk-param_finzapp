@@ -1,0 +1,30 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+@font-face {
+    font-family: 'Figtree-Light';
+    src: url('../fonts/figtree/Figtree-Light.ttf');
+}
+@font-face {
+    font-family: 'Figtree-Regular';
+    src: url('../fonts/figtree/Figtree-Regular.ttf');
+}
+@font-face {
+    font-family: 'Figtree-Medium';
+    src: url('../fonts/figtree/Figtree-Medium.ttf');
+}
+@font-face {
+    font-family: 'Figtree-SemiBold';
+    src: url('../fonts/figtree/Figtree-SemiBold.ttf');
+}
+@font-face {
+    font-family: 'Figtree-Bold';
+    src: url('../fonts/figtree/Figtree-Bold.ttf');
+}
+body{
+    font-family: 'Figtree-Regular';
+}

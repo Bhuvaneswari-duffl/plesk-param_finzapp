@@ -1,0 +1,140 @@
+
+
+.banner-section{
+    position: relative;
+}
+.banner-heading{
+    font-family: 'Figtree-Bold';
+    font-size: 30px;
+    line-height: 36px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    text-transform: uppercase;
+    width: 100%;
+    letter-spacing: 0.80px;
+}
+
+.faq-set {
+    width: 100%;
+background: linear-gradient(0deg, #0C366F 0%, #2452AB 44%, #0C366F 93.9%);
+    border: 3px solid #fff;
+    position: relative;
+    top: -20px;
+    padding: 62px 100px;
+}
+
+.accordion-button{
+    color: #FFF;
+    font-family: 'Figtree-Bold';
+font-size: 18px;
+font-style: normal;
+/* font-weight: 600; */
+line-height: 24px; /* 32.4px */
+letter-spacing: 0.54px;
+width: 100%;
+}
+
+.accordion-body p {
+    width: 100%;
+    color: #FFF;
+    font-family: 'sen';
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 150%; /* 22.5px */
+letter-spacing: 0.45px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.accordion-button {
+    padding: 1.5rem 1.25rem;
+}
+
+.accordion-button::after {
+    background-image: url("../images-new/wplus.svg");
+    transition: all 0.5s;
+  }
+  .accordion-button:not(.collapsed)::after {
+    background-image: url("../images-new/wminus.svg");
+  }
+  .accordion-button::after {
+    transition: all 0.5s;
+    position: absolute;
+    top: 37%;
+    right: 41px;
+  }
+
+  .accordion {
+    background-color: transparent;
+  }
+  
+  .accordion-item {
+    background-color: transparent;
+    border: unset !important;
+    border-bottom:1px solid #fff !important;
+  }
+
+  .accordion-button:not(.collapsed) {
+    background-color: transparent;
+  }
+
+  .accordion-item:first-of-type .accordion-button {
+    background-color: transparent;
+  }
+
+
+  .accordion-button:not(.collapsed) {
+    color: #fff;
+    box-shadow: unset !important;
+  }
+
+  .accordion-button {
+    background-color: transparent;
+  }
+
+  .accordion-button:focus {
+    border-color: transparent !important;
+    box-shadow: unset !important;
+  }
+
+  @media (max-width:991px) {
+    .faq-set {
+        padding: 22px 30px 60px 30px;
+    }
+    .banner-section img {
+      width: 100%;
+      min-height: 220px;
+      object-fit: cover;
+  }
+  }
+
+  @media (max-width:767px) {
+    .accordion-button {
+        padding-right: 20%;
+    }
+    .banner-section img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+  }
+  }
+
+  @media (max-width:424px) {
+    .accordion-button {
+        font-size: 15px;
+    }
+  }
+
